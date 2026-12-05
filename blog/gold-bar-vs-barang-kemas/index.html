@@ -201,6 +201,20 @@ footer{background:var(--dark);border-top:1px solid rgba(255,255,255,.07);padding
 .bar-label{width:140px;font-size:.78rem}
 .nav-links{display:none}
 }
+
+/* mobile: wide tables scroll inside themselves */
+@media(max-width:640px){.metric-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+
+/* mobile overflow fix (tables scroll in place, compact nav) */
+@media(max-width:640px){
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.nav-links{display:none}
+.nav-inner{gap:8px}
+.nav-cta{padding:6px 10px;font-size:12px}
+.nav-back{white-space:normal;font-size:12px}
+.kalkulator-group,.kalkulator-group *{min-width:0;max-width:100%}
+pre,code{white-space:pre-wrap;word-break:break-word}
+}
 </style>
 </head>
 <body>

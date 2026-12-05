@@ -109,6 +109,19 @@ details[open] summary::after{content:"－";}
 .btn:hover{background:var(--gold2);}
 footer{background:var(--dark);padding:28px 0;text-align:center;color:var(--muted);font-size:.82rem;}
 footer a{color:var(--muted);}
+
+/* mobile overflow fix (tables scroll in place, compact nav) */
+@media(max-width:640px){
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.nav-links{display:none}
+.nav-inner{gap:8px}
+.nav-cta{padding:6px 10px;font-size:12px}
+.nav-back{white-space:normal;font-size:12px}
+.kalkulator-group,.kalkulator-group *{min-width:0;max-width:100%}
+pre,code{white-space:pre-wrap;word-break:break-word}
+}
+
+html,body{overflow-x:clip}
 </style>
 <script type="application/ld+json">
 {

@@ -168,6 +168,17 @@ footer a{color:var(--gold2);opacity:.7}
   .stat-row{grid-template-columns:1fr 1fr}
   .card-grid{grid-template-columns:1fr}
 }
+
+/* mobile overflow fix (tables scroll in place, compact nav) */
+@media(max-width:640px){
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.nav-links{display:none}
+.nav-inner{gap:8px}
+.nav-cta{padding:6px 10px;font-size:12px}
+.nav-back{white-space:normal;font-size:12px}
+.kalkulator-group,.kalkulator-group *{min-width:0;max-width:100%}
+pre,code{white-space:pre-wrap;word-break:break-word}
+}
 </style>
 </head>
 <body>

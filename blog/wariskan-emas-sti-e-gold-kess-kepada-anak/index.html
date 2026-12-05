@@ -141,6 +141,9 @@ details[open] summary::after{content:'−'}
 .divider{height:1px;background:var(--color-border);margin:2.5rem 0}
 @media(max-width:700px){.nav-links{display:none}}
 @media(max-width:640px){.stat-callout{flex-direction:column;gap:0.5rem}}
+
+/* mobile: wide tables scroll inside themselves */
+@media(max-width:640px){.metric-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 </style>
 </head>
 <body>
