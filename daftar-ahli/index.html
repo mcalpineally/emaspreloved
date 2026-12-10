@@ -599,7 +599,7 @@ const AFF_LINKS = [
   // Papar handle link dalam kad demo hero
   var handle = pick.split('/ref/')[1] || '';
   var linkEl = document.getElementById('rotLink');
-  if (linkEl) linkEl.innerHTML = '/ref/<span>' + handle + '</span>';
+  if (linkEl) linkEl.innerHTML = '/ref/<span>' + (handle ? '\u2022\u2022\u2022\u2022\u2022\u2022' : '') + '</span>';
   var countEl = document.getElementById('rotCount');
   if (countEl) countEl.innerHTML = '<b>' + AFF_LINKS.length + '</b> ahli dalam putaran hari ini';
 })();

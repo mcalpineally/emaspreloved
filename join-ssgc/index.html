@@ -780,7 +780,7 @@ const AFF_LINKS = [
   document.querySelectorAll('[data-aff]').forEach(function(a){ a.setAttribute('href', pick); });
   var handle = pick.split('/ref/')[1] || '';
   var linkEl = document.getElementById('rotLink');
-  if (linkEl) linkEl.innerHTML = '/ref/<span>' + handle + '</span>';
+  if (linkEl) linkEl.innerHTML = '/ref/<span>' + (handle ? '\u2022\u2022\u2022\u2022\u2022\u2022' : '') + '</span>';
   var countEl = document.getElementById('rotCount');
   if (countEl) countEl.innerHTML = '<b>' + AFF_LINKS.length + '</b> member(s) in rotation today';
 })();
