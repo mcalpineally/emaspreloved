@@ -403,7 +403,7 @@ footer a:hover{color:var(--gold2)}
   <div class="cta-block">
     <h2>Ready? Register Your SSGC Account</h2>
     <p>Use the button below — authorised affiliate link, starts at Assistant Manager rank, 0.1g free gold on activation.</p>
-    <a href="https://www.emassrisemantan.com/ref/alpianali" class="cta-btn" data-aff="kess" target="_blank" rel="noopener">Register SSGC Now →</a>
+    
     <div class="cta-note">Also read: <a href="/join-ssgc/" style="color:rgba(255,255,255,.45)">Full SSGC Overview (/join-ssgc/)</a> · <a href="/daftar-ahli/" style="color:rgba(255,255,255,.45)">Versi BM (/daftar-ahli/)</a></div>
   </div>
 
@@ -531,10 +531,10 @@ footer a:hover{color:var(--gold2)}
 </footer>
 
 <script>
-const AFF_LINKS = ["https://www.emassrisemantan.com/ref/alpianali"];
+const AFF_LINKS = [];
 document.querySelectorAll('[data-aff="kess"]').forEach(el => {
   const url = AFF_LINKS[Math.floor(Math.random() * AFF_LINKS.length)];
-  if (el.tagName === 'A') el.href = url;
+  if (url && el.tagName === 'A') el.href = url;
 });
 </script>
 </body>

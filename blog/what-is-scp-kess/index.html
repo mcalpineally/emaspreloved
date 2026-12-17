@@ -487,7 +487,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.45);text-align:center;padd
   <div class="cta-block">
     <h2>Start Earning SCP — Join SSGC</h2>
     <p>Register as an SSGC affiliate to begin saving 999.9 gold and accumulating SCP. New members receive 0.1g free gold on registration (late 2026).</p>
-    <a href="https://www.emassrisemantan.com/ref/alpianali" class="cta-btn" data-aff="kess" target="_blank" rel="noopener">Register SSGC Account →</a>
+    
     <div class="cta-note">
       <a href="/blog/how-to-register-ssgc/" style="color:rgba(255,255,255,.45)">How to register step-by-step</a> ·
       <a href="/join-ssgc/" style="color:rgba(255,255,255,.45)">Full SSGC overview</a> ·
@@ -511,10 +511,10 @@ footer{background:var(--dark);color:rgba(255,255,255,.45);text-align:center;padd
 </footer>
 
 <script>
-const AFF_LINKS = ["https://www.emassrisemantan.com/ref/alpianali"];
+const AFF_LINKS = [];
 document.querySelectorAll('[data-aff="kess"]').forEach(el => {
   const url = AFF_LINKS[Math.floor(Math.random() * AFF_LINKS.length)];
-  if (el.tagName === 'A') el.href = url;
+  if (url && el.tagName === 'A') el.href = url;
 });
 </script>
 </body>
